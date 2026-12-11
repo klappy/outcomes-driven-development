@@ -142,9 +142,9 @@ The `odd/ledger/2026-04-19-agent-team-pilot.md` ledger is the first DOLCHEO-nati
 
 ---
 
-## Tool-Level Implication — oddkit_encode Must Accept All Seven
+## Tool-Level Implication — oddkit execute{action:encode} Must Accept All Seven
 
-The `oddkit_encode` tool currently recognizes four hardcoded artifact types and collapses batched input into a single typed blob. DOLCHEO expands the recognized set to seven and requires per-artifact output.
+The `oddkit execute{action:encode}` tool currently recognizes four hardcoded artifact types and collapses batched input into a single typed blob. DOLCHEO expands the recognized set to seven and requires per-artifact output.
 
 Concrete requirements that follow from this vocabulary:
 
